@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Marriott Hotel and Restaurant</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header: logo and menu bar -->
+  <header>
+    <a class="brand" href="index.html">
+      <img src="images/logo.png" alt="Restaurant logo">
+      <span>Marriott Hotel and Restaurant</span>
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Menu</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+  <!-- Main content of this page -->
+  <main>
+    <h2>Contact Us</h2>
+    <p class="intro">Phone: <a href="tel:03199825618">03199825618</a><br>
+      Email: <a href="mailto:zarishktk077@gmail.com">zarishktk077@gmail.com</a><br>
+      Address: Sabir Abad, Karak<br>Hours: 6 AM to 12 AM, daily</p>
+    <form action="mailto:zarishktk077@gmail.com" method="post" enctype="text/plain">
+      <label for="name">Full Name</label>
+      <input id="name" name="name" type="text" required>
+      <label for="email">Email Address</label>
+      <input id="email" name="email" type="email" required>
+      <label for="phone">Phone Number</label>
+      <input id="phone" name="phone" type="tel" required>
+      <label for="subject">Subject</label>
+      <input id="subject" name="subject" type="text" required>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </main>
+  <!-- Footer -->
+  <footer>
+    <p>Marriott Hotel and Restaurant, Sabir Abad, Karak</p>
+    <p>Open daily: 6 AM to 12 AM | 03199825618</p>
+  </footer>
+</body>
+</html>

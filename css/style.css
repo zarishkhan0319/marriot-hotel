@@ -1,0 +1,55 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap');
+
+/* General */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Poppins, Arial, sans-serif; background: #fff8e7; color: #222; line-height: 1.6; }
+h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; }
+h2::after { content: ''; display: block; width: 70px; height: 4px; margin: 6px auto 0; background: #f28c28; border-radius: 4px; }
+h2 { text-align: center; color: #0b2545; font-size: 2rem; margin: 40px 15px 15px; }
+.intro { text-align: center; margin: 0 20px 20px; }
+
+/* Header and menu */
+header { position: sticky; top: 0; z-index: 10; border-bottom: 4px solid #e9b44c; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; padding: 12px 5%; background: #0b2545; }
+.brand { display: flex; align-items: center; gap: 10px; color: #e9b44c; text-decoration: none; font-weight: bold; }
+.brand img { width: 65px; }
+nav { display: flex; flex-wrap: wrap; gap: 6px; }
+nav a { color: #fff; text-decoration: none; padding: 6px 14px; border-radius: 20px; }
+nav a:hover, nav a.active { background: #e9b44c; color: #0b2545; }
+
+/* Home banner with background image */
+.banner { min-height: 85vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px; color: #fff; background: linear-gradient(rgba(11,37,69,0.6), rgba(11,37,69,0.6)), url("../images/banner.jpg") center / cover; }
+.banner h1 { font-size: 3.2rem; max-width: 750px; color: #ffe2a3; }
+.button, button { margin-top: 20px; padding: 12px 28px; background: #f28c28; color: #fff; border: none; border-radius: 30px; text-decoration: none; cursor: pointer; }
+.button:hover, button:hover { background: #2e8b57; }
+
+/* Cards and gallery (CSS Grid) */
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; padding: 20px 5%; }
+.card, figure { background: #fff; border: 2px solid #e9b44c; border-radius: 15px; overflow: hidden; text-align: center; padding-bottom: 12px; transition: transform 0.3s; }
+.card:hover, figure:hover { transform: translateY(-8px); box-shadow: 0 8px 20px rgba(0,0,0,0.2); }
+.card img, figure img { width: 100%; height: 230px; object-fit: cover; }
+.price { color: #b5341f; font-weight: bold; font-size: 1.1rem; }
+
+/* Quick facts (Flexbox) */
+.facts { display: flex; flex-wrap: wrap; gap: 20px; padding: 20px 5%; }
+.facts div { flex: 1; min-width: 220px; text-align: center; padding: 20px; background: #0b2545; color: #fff; border-bottom: 5px solid #f28c28; border-radius: 15px; }
+.facts h3 { color: #e9b44c; }
+
+/* About page (Flexbox) */
+.story { display: flex; gap: 25px; align-items: center; padding: 10px 5%; }
+.story img { width: 50%; border-radius: 15px; }
+.story p { margin-bottom: 12px; }
+
+/* Contact form */
+form { display: flex; flex-direction: column; max-width: 500px; margin: 20px auto; padding: 20px; background: #fff; border: 2px solid #e9b44c; border-radius: 15px; }
+input, textarea { padding: 10px; margin-bottom: 12px; border: 1px solid #aaa; border-radius: 8px; font: inherit; }
+
+footer { text-align: center; background: #0b2545; color: #fff; padding: 20px; margin-top: 40px; }
+
+/* Mobile screens */
+@media (max-width: 700px) {
+  header, .story { flex-direction: column; }
+  header { position: static; }
+  .story img { width: 100%; }
+  .banner h1 { font-size: 1.8rem; }
+}
