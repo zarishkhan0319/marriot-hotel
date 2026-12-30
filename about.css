@@ -1,0 +1,14 @@
+/* About page: logo blended into the background */
+.about-page main { position: relative; z-index: 0; display: flow-root; padding-bottom: 40px; }
+.about-page main::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    url("../images/logo.png") center / contain no-repeat,
+    linear-gradient(to bottom right, #fff, #000);
+  background-blend-mode: multiply;
+  opacity: 0.32;
+}
+.about-page footer { margin-top: 0; }
