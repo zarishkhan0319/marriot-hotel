@@ -6,9 +6,9 @@
   inset: 0;
   z-index: -1;
   background:
-    url("../images/logo.png") center / contain no-repeat,
-    linear-gradient(to bottom right, #fff, #000);
+    url("../images/about-bg.png") center / cover no-repeat,
+    linear-gradient(to bottom right, #fff, #f5f0e8);
   background-blend-mode: multiply;
-  opacity: 0.32;
+  opacity: 0.22;
 }
 .about-page footer { margin-top: 0; }
