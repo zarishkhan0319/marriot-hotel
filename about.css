@@ -1,13 +1,14 @@
 /* About page: background image blended at low opacity */
 .about-page { background: #fff; }
-.about-page main { position: relative; z-index: 0; display: flow-root; padding-bottom: 40px; background: transparent; }
+.about-page main { position: relative; display: flow-root; padding-bottom: 40px; background: transparent; }
 .about-page main::before {
   content: '';
   position: absolute;
   inset: 0;
-  z-index: -1;
+  z-index: 0;
   background: url("../images/about-bg.png") center / cover no-repeat;
-  opacity: 0.25;
+  opacity: 0.3;
   pointer-events: none;
 }
+.about-page main > * { position: relative; z-index: 1; }
 .about-page footer { margin-top: 0; }
