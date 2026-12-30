@@ -1,0 +1,10 @@
+/* About page: background image blended at low opacity */
+.about-page { background: #fff; }
+.about-page main {
+  display: flow-root;
+  padding-bottom: 40px;
+  background:
+    linear-gradient(rgba(255, 248, 231, 0.82), rgba(255, 248, 231, 0.82)),
+    url("../images/about-bg.png") center / cover no-repeat;
+}
+.about-page footer { margin-top: 0; }
