@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Home | Marriott Hotel and Restaurant</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
-<body>
+<body class="home-page">
   <!-- Header: logo and menu bar -->
   <header>
     <a class="brand" href="index.html">
@@ -21,44 +22,155 @@
       <a href="contact.html">Contact</a>
     </nav>
   </header>
-  <!-- Main content of this page -->
+
+  <!-- Main content -->
   <main>
-    <section class="banner">
-      <h1>Come for the tea. Stay for the taste.</h1>
-      <p>Leave like family.</p>
-      <a class="button" href="services.html">See our menu</a>
+    <!-- Elite Hero Banner -->
+    <section class="hero">
+      <div class="hero-inner">
+        <span class="hero-eyebrow">Sabir Abad, Karak &bull; Open Daily 6 AM &ndash; 12 AM</span>
+        <h1>Come for the Tea.<br>Stay for the Taste.</h1>
+        <p class="hero-motto">Born Over One Fire. Served Like Family.</p>
+        <p class="hero-desc">From steaming morning chai to sizzling karahi and late-night family feasts—cooked fresh with decades of heart and heritage.</p>
+        <div class="hero-actions">
+          <a class="btn-gold" href="services.html">Explore Our Menu</a>
+          <a class="btn-ghost" href="about.html">Our Family Story</a>
+        </div>
+      </div>
     </section>
-    <h2>Welcome</h2>
-    <p class="intro">From karahi to bhindi, my father still cooks every dish himself.</p>
-    <!-- Three quick facts -->
-    <div class="facts">
-      <div><h3>Our Tea</h3><p>What we first became known for.</p></div>
-      <div><h3>Family Room</h3><p>A separate room for your gathering.</p></div>
-      <div><h3>Long Hours</h3><p>6 AM to 12 AM, every day.</p></div>
-    </div>
-    <h2>Favourites</h2>
-    <div class="grid">
-      <article class="card">
-        <img src="images/chai.jpg" alt="Chai">
-        <h3>Chai</h3>
-        <p>Our famous cup of tea.</p>
-        <p class="price">PKR 80</p>
-      </article>
-      <article class="card">
-        <img src="images/karahi.jpg" alt="Chicken Karahi">
-        <h3>Chicken Karahi</h3>
-        <p>Rich with tomatoes and fresh spices.</p>
-        <p class="price">PKR 1600 per kg</p>
-      </article>
-      <article class="card">
-        <img src="images/namkeen.jpg" alt="Namkeen">
-        <h3>Namkeen</h3>
-        <p>Simple salt, slow cooking, pure flavour.</p>
-        <p class="price">PKR 600 per plate</p>
-        <small>Sample image</small>
-      </article>
-    </div>
+
+    <!-- Trust / Highlight Strip -->
+    <section class="highlights">
+      <div class="highlight-item">
+        <span class="hl-title">Famous Tea</span>
+        <span class="hl-sub">Where our legacy began</span>
+      </div>
+      <div class="highlight-item">
+        <span class="hl-title">Private Family Rooms</span>
+        <span class="hl-sub">Comfort &amp; privacy for every gathering</span>
+      </div>
+      <div class="highlight-item">
+        <span class="hl-title">Fresh Every Order</span>
+        <span class="hl-sub">Authentic home-style cooking</span>
+      </div>
+      <div class="highlight-item">
+        <span class="hl-title">18 Hours Daily</span>
+        <span class="hl-sub">6:00 AM to 12:00 AM</span>
+      </div>
+    </section>
+
+    <!-- Signature Intro -->
+    <section class="home-story-strip">
+      <div class="story-strip-media">
+        <img src="images/dining-room.jpg" alt="Dining room at Marriott Hotel and Restaurant">
+      </div>
+      <div class="story-strip-content">
+        <span class="section-eyebrow">A Taste of Tradition</span>
+        <h2>Two Rooms That Became a Landmark</h2>
+        <p>What started with one stove, a kettle, and a father&rsquo;s love for cooking has grown into Sabir Abad&rsquo;s premier gathering place. Whether you are stopping by for a strong cup of Special Chai or bringing the whole family for a grand dinner spread, every table is treated like home.</p>
+        <a class="link-gold" href="about.html">Read our full story &rarr;</a>
+      </div>
+    </section>
+
+    <!-- Signature Favourites -->
+    <section class="favourites-section">
+      <div class="section-head">
+        <span class="section-eyebrow">Guest Favourites</span>
+        <h2>Signatures From Our Kitchen</h2>
+        <p class="section-sub">The dishes and drinks our guests come back for, morning to midnight.</p>
+      </div>
+
+      <div class="fav-grid">
+        <article class="fav-card">
+          <div class="fav-photo">
+            <img src="images/chai.jpg" alt="Chai">
+            <span class="fav-tag">Signature</span>
+          </div>
+          <div class="fav-body">
+            <h3>Chai</h3>
+            <p>Our famous, perfectly brewed cup of tea.</p>
+            <span class="fav-price">PKR 80</span>
+          </div>
+        </article>
+
+        <article class="fav-card">
+          <div class="fav-photo">
+            <img src="images/special_chai.jpg" alt="Special Chai">
+            <span class="fav-tag">Best Seller</span>
+          </div>
+          <div class="fav-body">
+            <h3>Special Chai</h3>
+            <p>Richer, creamier, and stronger for true tea lovers.</p>
+            <span class="fav-price">PKR 100</span>
+          </div>
+        </article>
+
+        <article class="fav-card">
+          <div class="fav-photo">
+            <img src="images/karahi.jpg" alt="Chicken Karahi">
+            <span class="fav-tag">Chef&rsquo;s Pick</span>
+          </div>
+          <div class="fav-body">
+            <h3>Chicken Karahi</h3>
+            <p>Sizzling hot with fresh tomatoes and bold spices.</p>
+            <span class="fav-price">PKR 1600 / kg</span>
+          </div>
+        </article>
+
+        <article class="fav-card">
+          <div class="fav-photo">
+            <img src="images/roast.jpg" alt="Chicken Roast">
+            <span class="fav-tag">Special</span>
+          </div>
+          <div class="fav-body">
+            <h3>Chicken Roast</h3>
+            <p>Whole roasted chicken, golden, juicy, and spiced.</p>
+            <span class="fav-price">Price coming soon</span>
+          </div>
+        </article>
+
+        <article class="fav-card">
+          <div class="fav-photo">
+            <img src="images/namkeen.jpg" alt="Namkeen">
+          </div>
+          <div class="fav-body">
+            <h3>Namkeen</h3>
+            <p>Simple salt, slow cooking, pure traditional flavour.</p>
+            <span class="fav-price">PKR 600 / plate</span>
+          </div>
+        </article>
+
+        <article class="fav-card">
+          <div class="fav-photo">
+            <img src="images/burger.jpg" alt="Burger">
+          </div>
+          <div class="fav-body">
+            <h3>Burger</h3>
+            <p>Loaded, crispy, and served fresh off the hot plate.</p>
+            <span class="fav-price">PKR 350</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="center-cta">
+        <a class="btn-gold" href="services.html">View Full Menu</a>
+      </div>
+    </section>
+
+    <!-- Final Call to Action Banner -->
+    <section class="visit-cta">
+      <div class="visit-cta-inner">
+        <span class="section-eyebrow">Visit Us Today</span>
+        <h2>Your Table Is Waiting in Sabir Abad</h2>
+        <p>Open every single day from 6:00 AM to 12:00 AM. Call ahead for family rooms, gatherings, or takeaway orders.</p>
+        <div class="hero-actions">
+          <a class="btn-gold" href="tel:03199825618">Call 03199825618</a>
+          <a class="btn-ghost" href="contact.html">Directions &amp; Contact</a>
+        </div>
+      </div>
+    </section>
   </main>
+
   <!-- Footer -->
   <footer>
     <p>Marriott Hotel and Restaurant, Sabir Abad, Karak</p>

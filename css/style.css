@@ -46,6 +46,13 @@ input, textarea { padding: 10px; margin-bottom: 12px; border: 1px solid #aaa; bo
 
 footer { text-align: center; background: #0b2545; color: #fff; padding: 20px; margin-top: 40px; }
 
+/* Moving pictures (CSS animation) */
+.photo { overflow: hidden; }
+.photo img { display: block; animation: zoom 6s ease-in-out infinite alternate; }
+.banner { position: relative; overflow: hidden; isolation: isolate; }
+.banner::before { content: ''; position: absolute; inset: 0; z-index: -1; background: inherit; animation: zoom 10s ease-in-out infinite alternate; }
+@keyframes zoom { from { transform: scale(1); } to { transform: scale(1.12); } }
+
 /* Mobile screens */
 @media (max-width: 700px) {
   header, .story { flex-direction: column; }

@@ -1,0 +1,350 @@
+/* Elite Home Page Styling (Dark Luxe + Gold) */
+.home-page {
+  background: #14161a;
+  color: #f5efe0;
+}
+
+.home-page h1,
+.home-page h2,
+.home-page h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.home-page h2::after {
+  display: none;
+}
+
+.home-page .section-eyebrow,
+.home-page .hero-eyebrow {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #e8c468;
+  margin-bottom: 12px;
+}
+
+/* Hero Section */
+.home-page .hero {
+  position: relative;
+  min-height: 86vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px 5%;
+  background:
+    linear-gradient(160deg, rgba(12, 14, 18, 0.72), rgba(12, 14, 18, 0.84)),
+    url("../images/banner.jpg") center / cover no-repeat;
+  border-bottom: 2px solid rgba(232, 196, 104, 0.35);
+}
+
+.home-page .hero-inner {
+  max-width: 780px;
+}
+
+.home-page .hero h1 {
+  font-size: clamp(2.4rem, 5.5vw, 4.2rem);
+  line-height: 1.12;
+  color: #f8e7b2;
+  margin: 0 0 14px;
+}
+
+.home-page .hero-motto {
+  font-size: clamp(1.08rem, 2vw, 1.35rem);
+  font-style: italic;
+  color: #e8c468;
+  margin: 0 0 16px;
+}
+
+.home-page .hero-desc {
+  color: rgba(245, 239, 224, 0.88);
+  font-size: 1.02rem;
+  line-height: 1.7;
+  max-width: 620px;
+  margin: 0 auto 28px;
+}
+
+.home-page .hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+.home-page .btn-gold,
+.home-page .btn-ghost {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 999px;
+  font-size: 0.96rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+}
+
+.home-page .btn-gold {
+  background: #e8c468;
+  color: #14161a;
+}
+
+.home-page .btn-gold:hover {
+  background: #f5d88b;
+  transform: translateY(-2px);
+}
+
+.home-page .btn-ghost {
+  border: 1.5px solid #e8c468;
+  color: #f5e2a6;
+  background: rgba(20, 22, 26, 0.45);
+}
+
+.home-page .btn-ghost:hover {
+  background: rgba(232, 196, 104, 0.16);
+  transform: translateY(-2px);
+}
+
+/* Highlight Strip */
+.home-page .highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 18px;
+  max-width: 1120px;
+  margin: -38px auto 50px;
+  padding: 0 5%;
+  position: relative;
+  z-index: 2;
+}
+
+.home-page .highlight-item {
+  background: #1c1f26;
+  border: 1px solid rgba(232, 196, 104, 0.35);
+  border-radius: 14px;
+  padding: 20px 18px;
+  text-align: center;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.38);
+}
+
+.home-page .hl-title {
+  display: block;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #e8c468;
+  margin-bottom: 4px;
+}
+
+.home-page .hl-sub {
+  display: block;
+  font-size: 0.85rem;
+  color: rgba(245, 239, 224, 0.78);
+}
+
+/* Story Strip */
+.home-page .home-story-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 36px;
+  max-width: 1120px;
+  margin: 0 auto 60px;
+  padding: 0 5%;
+}
+
+.home-page .story-strip-media {
+  flex: 1 1 360px;
+}
+
+.home-page .story-strip-media img {
+  width: 100%;
+  border-radius: 16px;
+  border: 2px solid rgba(232, 196, 104, 0.55);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.42);
+  display: block;
+}
+
+.home-page .story-strip-content {
+  flex: 1 1 380px;
+}
+
+.home-page .story-strip-content h2 {
+  text-align: left;
+  margin: 0 0 14px;
+  color: #f5e2a6;
+  font-size: clamp(1.7rem, 3vw, 2.35rem);
+}
+
+.home-page .story-strip-content p {
+  color: rgba(245, 239, 224, 0.88);
+  line-height: 1.75;
+  margin-bottom: 18px;
+}
+
+.home-page .link-gold {
+  color: #e8c468;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(232, 196, 104, 0.5);
+  padding-bottom: 2px;
+}
+
+.home-page .link-gold:hover {
+  color: #f8e7b2;
+  border-color: #f8e7b2;
+}
+
+/* Favourites Section */
+.home-page .favourites-section {
+  max-width: 1160px;
+  margin: 0 auto 70px;
+  padding: 0 5%;
+}
+
+.home-page .section-head {
+  text-align: center;
+  max-width: 660px;
+  margin: 0 auto 36px;
+}
+
+.home-page .section-head h2 {
+  margin: 0 0 10px;
+  color: #f5e2a6;
+  font-size: clamp(1.85rem, 3.2vw, 2.5rem);
+}
+
+.home-page .section-sub {
+  color: rgba(245, 239, 224, 0.8);
+  font-size: 0.98rem;
+}
+
+.home-page .fav-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 24px;
+}
+
+.home-page .fav-card {
+  background: #1c1f26;
+  border: 1px solid rgba(232, 196, 104, 0.28);
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.home-page .fav-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(232, 196, 104, 0.72);
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.45);
+}
+
+.home-page .fav-photo {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+
+.home-page .fav-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s ease;
+}
+
+.home-page .fav-card:hover .fav-photo img {
+  transform: scale(1.06);
+}
+
+.home-page .fav-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(20, 22, 26, 0.86);
+  color: #e8c468;
+  border: 1px solid rgba(232, 196, 104, 0.55);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.home-page .fav-body {
+  padding: 20px 20px 22px;
+  text-align: center;
+}
+
+.home-page .fav-body h3 {
+  color: #f5e2a6;
+  font-size: 1.28rem;
+  margin: 0 0 8px;
+}
+
+.home-page .fav-body p {
+  color: rgba(245, 239, 224, 0.82);
+  font-size: 0.92rem;
+  line-height: 1.55;
+  margin: 0 0 12px;
+}
+
+.home-page .fav-price {
+  display: inline-block;
+  color: #e8c468;
+  font-weight: 700;
+  font-size: 1.02rem;
+  letter-spacing: 0.02em;
+}
+
+.home-page .center-cta {
+  text-align: center;
+  margin-top: 34px;
+}
+
+/* Final Visit CTA */
+.home-page .visit-cta {
+  padding: 70px 5%;
+  text-align: center;
+  background:
+    linear-gradient(160deg, rgba(16, 18, 22, 0.82), rgba(16, 18, 22, 0.92)),
+    url("../images/open-air.jpg") center / cover no-repeat;
+  border-top: 1px solid rgba(232, 196, 104, 0.35);
+}
+
+.home-page .visit-cta-inner {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.home-page .visit-cta h2 {
+  margin: 0 0 12px;
+  color: #f5e2a6;
+  font-size: clamp(1.8rem, 3.2vw, 2.45rem);
+}
+
+.home-page .visit-cta p {
+  color: rgba(245, 239, 224, 0.85);
+  margin: 0 auto 26px;
+  line-height: 1.7;
+}
+
+.home-page footer {
+  margin-top: 0;
+}
+
+@media (max-width: 700px) {
+  .home-page .hero {
+    min-height: 70vh;
+    padding: 60px 5%;
+  }
+  .home-page .highlights {
+    margin-top: 24px;
+  }
+  .home-page .story-strip-content h2 {
+    text-align: center;
+  }
+  .home-page .story-strip-content {
+    text-align: center;
+  }
+}
